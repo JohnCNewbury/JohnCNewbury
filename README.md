@@ -13,5 +13,6 @@ Founder of **[Gopher](https://gophergo.io)**, a gig-work marketplace, and a hand
 - **Gopher Flow**: Ticket and store-build system where AI agents take work from plan to release (Laravel, PHP)
 - **Gopher HQ**: Operations dashboard for the whole marketplace
 - **Gopher iQ**: Knowledge base and search behind in-app help
+- **Gopher Brand Standards**: Brand and UI style guide behind every Gopher app: logo system, color, type and components
 
 <sub>Most of this work lives in private company repositories. **Compare. Decide. Execute.**</sub>
