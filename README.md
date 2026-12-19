@@ -7,7 +7,7 @@ Founder of **[Gopher](https://gophergo.io)**, a gig-work marketplace, and a hand
 #### Creator of [Clear Pick™](https://github.com/JohnCNewbury/Clear-Pick)
 *See the difference. Make the choice.* A visual-first AI decision-making methodology: the assistant shows the screen as it is beside real rendered options, and you pick before anything is built.
 
-#### What I've built
+#### What I've built/rebuilt
 - **Gopher Go · Gopher Request**: iOS and Android apps for workers and customers (Capacitor, React)
 - **Gopher API**: Node.js, Express and PostgreSQL backend with realtime updates
 - **Gopher Flow**: Ticket and store-build system where AI agents take work from plan to release (Laravel, PHP)
